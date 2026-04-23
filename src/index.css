@@ -1,0 +1,346 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f8fb;
+}
+
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #dbeafe, #eff6ff);
+}
+
+.login-card {
+  background: white;
+  padding: 40px;
+  width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-card h1 {
+  margin-bottom: 10px;
+  font-size: 40px;
+  color: #1e3a8a;
+}
+
+.login-card p {
+  margin-bottom: 25px;
+  color: #555;
+  font-size: 18px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.login-card button {
+  font-weight: bold;
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.login-card button:hover {
+  background: #1d4ed8;
+}
+.password-box {
+  position: relative;
+  width: 100%;
+}
+
+.password-box input {
+  width: 100%;
+  padding: 12px;
+  padding-right: 45px; /* creates space for the eye icon */
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+}
+/* DASHBOARD */
+.dashboard-page {
+  padding: 20px;
+  background: #f4f8fb;
+  min-height: 100vh;
+}
+
+.dashboard-header {
+  margin-bottom: 20px;
+}
+
+.dashboard-header h1 {
+  color: #1e40af;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #2563eb;
+}
+
+textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  resize: none;
+  box-sizing: border-box;
+}
+
+.analyze-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.full-width {
+  grid-column: span 2;
+}
+.patient-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.patient-form label {
+  font-weight: bold;
+  color: #1e40af;
+  margin-top: 8px;
+}
+
+.patient-form input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  background: #1e3a8a;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 20px 0;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+.welcome-page {
+  display: flex;
+  min-height: 100vh;
+  padding: 40px;
+  background: #f4f8fb;
+  gap: 30px;
+}
+
+.welcome-left {
+  flex: 2;
+}
+
+.welcome-left h1 {
+  font-size: 36px;
+  color: #1e3a8a;
+}
+
+.welcome-left p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.workflow-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.workflow-card {
+  width: 280px;
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.workflow-card:hover {
+  transform: translateY(-5px);
+}
+
+.welcome-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.illustration-card {
+  width: 300px;
+  height: 300px;
+  background: #1e3a8a;
+  border-radius: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.hospital-icon {
+  font-size: 120px;
+  margin: 0;
+}
+.welcome-page-new {
+  min-height: 100vh;
+  background: #f4f8fb;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  text-align: center;
+  padding: 40px;
+}
+
+.welcome-page-new h1 {
+  font-size: 52px;
+  color: #1e3a8a;
+  margin: 0;
+}
+
+.welcome-subtitle {
+  font-size: 24px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.doctor-illustration img {
+  width: 230px;
+  height: auto;
+}
+
+.action-cards {
+  display: flex;
+  gap: 25px;
+  margin-top: 10px;
+}
+
+.action-card {
+  width: 260px;
+  padding: 25px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.action-card:hover {
+  transform: translateY(-6px);
+}
+
+.action-card h2 {
+  margin-bottom: 10px;
+  color: #1e3a8a;
+}
+.patient-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f8fb;
+}
+
+.patient-card {
+  width: 700px;
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.patient-card h1 {
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  margin: 18px 0;
+}
+
+.form-row label {
+  width: 180px;
+  font-weight: bold;
+}
+
+.form-row input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
